@@ -26,7 +26,7 @@
 ---
 
 ## Setup New Texture:
-> ### New TextureRecord arguments
+> ### New TextureRecord Arguments
 > 1. New Texture.
 > 2. Start of element on horizontal plane (left to right).
 > 3. start of element on virtical plane (top to bottom).

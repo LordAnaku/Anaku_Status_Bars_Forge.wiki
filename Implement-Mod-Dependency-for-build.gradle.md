@@ -1,0 +1,12 @@
+## Repositories
+```gradle
+repositories {
+    maven { url 'https://lordanaku.jfrog.io/artifactory/anaku_mods/'}
+}
+```
+## Dependencies
+```gradle
+dependencies {
+	implementation fg.deobf("io.github.lordanaku:anaku_status_bars:${project.anaku_status_bars_version}")
+}
+```

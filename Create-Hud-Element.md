@@ -25,6 +25,23 @@
 
 ---
 
+## Setup New Texture:
+> ### New TextureRecord arguments
+> 1. New Texture.
+> 2. Start of element on horizontal plane (left to right).
+> 3. start of element on virtical plane (top to bottom).
+> 4. Width of element.
+> 5. Height of element.
+> 6. Width of texture.
+> 7. height of texture.
+
+```java
+    /* * Set Identifier to new texture path * */
+    public static final ResourceLocation NEW_TEXTURES = new ResourceLocation(MOD_ID, "textures/gui/mana_hud_element.png");
+    /* * Create new TextureRecord * */
+    public static final TextureRecord MANA_ICON = new TextureRecord(NEW_TEXTURES, 99, 0, 9, 9, 256, 256);
+```
+
 ## Render Bar:
 
 ```java
@@ -173,21 +190,3 @@
     }
 ```
 
----
-
-## Setup New Texture:
-
-```java
-    /* * Set Identifier to new texture path * */
-    public static final ResourceLocation NEW_TEXTURES = new ResourceLocation(MOD_ID, "textures/gui/mana_hud_element.png");
-    /* * Create new TextureRecord * */
-    public static final TextureRecord MANA_ICON = new TextureRecord(NEW_TEXTURES, 99, 0, 9, 9, 256, 256);
-```
-> ### New TextureRecord arguments
-> 1. New Texture.
-> 2. Start of element on horizontal plane (left to right).
-> 3. start of element on virtical plane (top to bottom).
-> 4. Width of element.
-> 5. Height of element.
-> 6. Width of texture.
-> 7. height of texture.

@@ -1,1 +1,1 @@
-Welcome to the Anaku_Status_Bars_Forge wiki!
+Welcome to the Anaku's Status Bar [FORGE] wiki!

@@ -60,7 +60,7 @@
 ```java
     @Override
     public void renderIcon(PoseStack poseStack) {
-        RenderHudFunctions.drawIcon(poseStack, getSide(), RenderHudHelper.getPosYMod(getSide()), ManaBarDemoCore.MANA_ICON, 81);
+        RenderHudFunctions.drawIcon(poseStack, getSide(), RenderHudHelper.getPosYMod(getSide()), MANA_ICON, 81);
     }
 ```
 

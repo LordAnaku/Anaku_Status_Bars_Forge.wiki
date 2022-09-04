@@ -19,7 +19,7 @@
 > * Alpha float value.
 
 ```java
-    public static final HudElementType MANA = new HudElementType("mana", true, true, true, false,0x007FFF, 1);
+    public static final HudElementType MANA = new HudElementType("mana", true, true, true, false, 0x007FFF, 1);
     private boolean renderSide = MANA.shouldRender();
 ```
 

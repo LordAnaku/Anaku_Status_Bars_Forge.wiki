@@ -1,4 +1,6 @@
 ## Repositories
+> Match version with [mods](https://www.curseforge.com/minecraft/mc-mods/anakus-status-bars-forge).
+
 ```gradle
 repositories {
     maven { url 'https://lordanaku.jfrog.io/artifactory/anaku_mods/'}
